@@ -5,7 +5,6 @@ Thanks for your interest in improving the Footsteps App! This page explains how 
 ## Setting things up
 
 1. [Fork & Clone](https://help.github.com/articles/fork-a-repo/) ([why?](https://github.com/oppia/oppia/wiki/Why-fork-and-clone-Oppia%3F)) the repo. Then, go to `footsteps-app` (`cd footsteps-app`) and do `git remote add upstream https://github.com/fnplus/footsteps-app.git` (use `git@github.com:fnplus/footsteps-app.git` if using SSH) to add a remote called upstream and link it to Footsteps's main repository (this will be used to merge with the latest version on develop, mentioned later on and also to prevent running lint checks on merge commits when you later update your local branch with upstream/master).
-    - **Please do not use `sudo` at any point of the installation.** Oppia's setup does not require it. If you face any permissions issues, please make sure that the directory where you're trying to set up Footsteps as it does not require additional permissions.
    - If your upstream is not set correctly, the lint checks will run on merge commits as well. The way to fix this will be to update the upstream URL by running the following command: `git remote set-url upstream https://github.com/fnplus/footsteps-app.git` (use `git@github.com:fnplus/footsteps-app.git` if using SSH)
 
 ## Finding something to do...
