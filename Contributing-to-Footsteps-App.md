@@ -26,8 +26,8 @@ After you've successfully submitted PRs for two issues and merged them to master
 
     ```
       git fetch upstream
-      git checkout develop
-      git merge upstream/develop
+      git checkout master
+      git merge upstream/master
       git checkout -b your-branch-name
     ```
 
